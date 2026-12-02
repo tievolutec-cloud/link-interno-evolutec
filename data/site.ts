@@ -281,5 +281,15 @@ export const links: LinkItem[] = [
     icon: "tutorials",
     badge: "PDF",
     accent: "#f59e0b"
+  },
+  {
+    number: 27,
+    title: "Justificativa de Ponto",
+    description: "Envie justificativas relacionadas ao registro de ponto dos colaboradores.",
+    url: "https://rh.evolutec.org/justificativa-ponto",
+    category: "RH",
+    icon: "point-justification",
+    badge: "Sistema RH",
+    accent: "#0f766e"
   }
 ];

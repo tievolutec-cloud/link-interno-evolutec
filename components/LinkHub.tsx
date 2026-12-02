@@ -305,6 +305,17 @@ function HubIcon({ name }: { name: string }) {
         </svg>
       );
 
+    case "point-justification":
+      return (
+        <svg {...iconProps}>
+          <circle cx="8.5" cy="8.5" r="5.5" />
+          <path d="M8.5 5.5V9l2.5 1.5" />
+          <path d="M14 13h5l2 2v6h-7z" />
+          <path d="M19 13v3h2" />
+          <path d="m16 18 1.3 1.3 2.7-2.7" />
+        </svg>
+      );
+
     default:
       return (
         <svg {...iconProps}>
