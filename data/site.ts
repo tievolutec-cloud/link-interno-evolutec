@@ -26,10 +26,10 @@ export const links: LinkItem[] = [
     number: 1,
     title: "Acessar o Estatuto",
     description: "Consulte o estatuto e as normas internas da Evolutec.",
-    url: "https://estatutoevolutec.base44.app/",
+    url: "https://estatuto.evolutec.org/",
     category: "Documentos",
     icon: "statute",
-    badge: "Base44",
+    badge: "Estatuto",
     accent: "#084469"
   },
   {
@@ -76,7 +76,7 @@ export const links: LinkItem[] = [
     number: 6,
     title: "Calendário",
     description: "Consulte o calendário pedagógico e os principais compromissos.",
-    url: "https://calendariopedagogico.base44.app/",
+    url: "https://calendario.evolutec.org/",
     category: "Pedagógico",
     icon: "calendar",
     badge: "Calendário",
@@ -174,6 +174,16 @@ export const links: LinkItem[] = [
   },
   {
     number: 16,
+    title: "Evolutec Avaliação",
+    description: "Acesse o sistema de avaliações, liberação de provas e resultados dos alunos.",
+    url: "https://prova.evolutec.org/",
+    category: "Pedagógico",
+    icon: "results",
+    badge: "Avaliações",
+    accent: "#2563eb"
+  },
+  {
+    number: 17,
     title: "Formatura Evolutec - Sistema",
     description: "Acesse o sistema de organização e gestão das formaturas da Evolutec.",
     url: "https://formaturaevolutec.base44.app/login",
@@ -183,7 +193,7 @@ export const links: LinkItem[] = [
     accent: "#0f766e"
   },
   {
-    number: 17,
+    number: 18,
     title: "Fotos pra Crachá",
     description: "Acesse a pasta compartilhada com as fotos destinadas à produção dos crachás.",
     url: "https://onedrive.live.com/shared?id=%2Fpersonal%2F9bec3c382d426941%2FDocuments%2FDocuments%2FEVOLUTEC%2Fcrach%C3%A1%2FFOTOS%20PARA%20CRACH%C3%81&listurl=%2Fpersonal%2F9bec3c382d426941%2FDocuments",
@@ -193,7 +203,7 @@ export const links: LinkItem[] = [
     accent: "#0ea5e9"
   },
   {
-    number: 18,
+    number: 19,
     title: "Indicação - Controle",
     description: "Acesse a planilha de registro e acompanhamento das indicações.",
     url: "https://docs.google.com/spreadsheets/d/1Y9qWAZSpfzqcU-DgIugiCTypk9yISuM11V1U46yqRRE/edit?gid=0#gid=0",
@@ -203,7 +213,7 @@ export const links: LinkItem[] = [
     accent: "#ec4899"
   },
   {
-    number: 19,
+    number: 20,
     title: "Justificativa de Ponto",
     description: "Envie justificativas relacionadas ao registro de ponto dos colaboradores.",
     url: "https://rh.evolutec.org/justificativa-ponto",
@@ -213,7 +223,7 @@ export const links: LinkItem[] = [
     accent: "#0f766e"
   },
   {
-    number: 20,
+    number: 21,
     title: "Manual de Início de Novos Alunos",
     description: "Consulte o protocolo de início e recepção dos novos alunos.",
     url: "https://drive.google.com/file/d/1rnepOo68uZzMyJb2NZ5ef6_W033n-vij/view?usp=drivesdk",
@@ -223,7 +233,7 @@ export const links: LinkItem[] = [
     accent: "#ca8a04"
   },
   {
-    number: 21,
+    number: 22,
     title: "#Para Todos Instrutores",
     description: "Acesse a pasta compartilhada com materiais e arquivos destinados a todos os instrutores.",
     url: "https://onedrive.live.com/shared?id=%2Fpersonal%2Fb1ae0066d4fb544f%2FDocuments%2FDRIVE%20%2D%20INSTRUTOR%2F%23PARA%20TODOS%23&listurl=%2Fpersonal%2Fb1ae0066d4fb544f%2FDocuments&ithint=folder&e=iRdVou&migratedtospo=true&ga=1",
@@ -233,7 +243,7 @@ export const links: LinkItem[] = [
     accent: "#8b5cf6"
   },
   {
-    number: 22,
+    number: 23,
     title: "Pendência Recepção",
     description: "Acesse a planilha de controle e acompanhamento das pendências da recepção.",
     url: "https://docs.google.com/spreadsheets/d/1u3AeW8mJTQR84XDLjt9ZbCa8eOamPdNFvM1MDte0vJ8/edit?usp=drivesdk",
@@ -243,7 +253,7 @@ export const links: LinkItem[] = [
     accent: "#ef4444"
   },
   {
-    number: 23,
+    number: 24,
     title: "PLANILHA DE INICIANTES - ALUNOS",
     description: "Consulte a planilha de controle dos alunos iniciantes.",
     url: "https://drive.google.com/file/d/1kDY9-Fo_NTDGgKbjjwMyUGCJsNRFrtrA/view?usp=drivesdk",
@@ -253,7 +263,7 @@ export const links: LinkItem[] = [
     accent: "#8b5cf6"
   },
   {
-    number: 24,
+    number: 25,
     title: "Planilha de Valores 02/07/2026",
     description: "Consulte a tabela de valores e pacotes de cursos vigente desde 02/07/2026.",
     url: "https://drive.google.com/file/d/1kIKKVHfeNmZ5LSbaf9b5Bjr4hAnDLgJX/view?usp=drivesdk",
@@ -263,7 +273,7 @@ export const links: LinkItem[] = [
     accent: "#10b981"
   },
   {
-    number: 25,
+    number: 26,
     title: "Planilha Matrículas Comercial",
     description: "Consulte o modelo de controle das matrículas da equipe comercial.",
     url: "https://drive.google.com/file/d/1vXXbwqJ6MOTPB7_vQkx-basoLNE9OoGD/view?usp=drivesdk",
@@ -273,7 +283,7 @@ export const links: LinkItem[] = [
     accent: "#06b6d4"
   },
   {
-    number: 26,
+    number: 27,
     title: "Treinamento de Vendas",
     description: "Acesse o material de treinamento de vendas da equipe Evolutec.",
     url: "https://drive.google.com/file/d/1ySvKKo4C6VxZqrocBxYOFMEzjUNhEwvT/view?usp=drivesdk",
@@ -283,7 +293,7 @@ export const links: LinkItem[] = [
     accent: "#f59e0b"
   },
   {
-    number: 27,
+    number: 28,
     title: "Vídeos e Tutoriais",
     description: "Acesse vídeos, orientações e tutoriais para a equipe.",
     url: "https://evolutecplay.base44.app/",
