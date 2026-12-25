@@ -96,10 +96,10 @@ export const links: LinkItem[] = [
     number: 8,
     title: "Central de Pedidos",
     description: "Acesse a central para acompanhar pedidos, entradas e saídas de produtos.",
-    url: "https://centralevolutec.base44.app/",
+    url: "https://pedidos.evolutec.org/",
     category: "Gestão",
     icon: "orders",
-    badge: "Base44",
+    badge: "Pedidos",
     accent: "#f97316"
   },
   {
@@ -126,10 +126,10 @@ export const links: LinkItem[] = [
     number: 11,
     title: "Controle de Resultados",
     description: "Acesse o sistema para acompanhar e controlar os resultados da Evolutec.",
-    url: "https://resultadoevolutec.base44.app/",
+    url: "https://resultado.evolutec.org/",
     category: "Gestão",
     icon: "results",
-    badge: "Base44",
+    badge: "Resultados",
     accent: "#10b981"
   },
   {
@@ -186,10 +186,10 @@ export const links: LinkItem[] = [
     number: 17,
     title: "Formatura Evolutec - Sistema",
     description: "Acesse o sistema de organização e gestão das formaturas da Evolutec.",
-    url: "https://formaturaevolutec.base44.app/login",
+    url: "https://formatura.evolutec.org/",
     category: "Formatura",
     icon: "graduation-system",
-    badge: "Base44",
+    badge: "Formatura",
     accent: "#0f766e"
   },
   {
